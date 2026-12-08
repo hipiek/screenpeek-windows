@@ -1,5 +1,7 @@
 # Screen Peek for Windows
 
+**On a Mac?** The Windows release below will not run on macOS. Use the [Mac handoff](MACOS-HANDOFF.md) and [paste-ready Codex prompt](MACOS-PROMPT.md) to build and verify a local port on your own Mac.
+
 Ask a local Codex chat for help with what you're working on. When visual context would help, it can request one frame of the active display or a named window. No background screenshots, network listener, or screenshot history. A full-display frame may include anything visible on that display. The tray's Disarm switch stops sharing.
 
 ## Install on Windows x64
