@@ -1,0 +1,3 @@
+# Paste into a local Codex chat on the Mac
+
+Help me build and test a macOS version of Screen Peek on this Mac, using https://github.com/hipiek/screenpeek-windows/blob/main/MACOS-HANDOFF.md. Read the linked Windows source for architecture, and treat the macos-preview branch as untested reference code, not a working release. Work locally on my Mac and preserve my existing Codex config. Ask me before installing anything, enabling screenshot access, or taking a live screenshot. Then follow the acceptance checks, including a fresh local Codex chat that chooses Screen Peek from context without being told its name. Tell me exactly what passed and what didn’t.
